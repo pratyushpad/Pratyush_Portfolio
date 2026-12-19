@@ -43,9 +43,15 @@ function AnimatedCounter({ value, suffix = '', label }: { value: number; suffix?
 
 const experiences = [
   {
+    role: 'Incoming Software Engineer Intern',
+    org: 'Meta',
+    period: 'Summer 2027',
+    desc: 'Joining Meta in Menlo Park, CA as a Software Engineer Intern for Summer 2027.',
+  },
+  {
     role: 'Software Development Engineer Intern',
     org: 'Amazon Web Services (AWS)',
-    period: 'Sept 2026 to Present',
+    period: 'Sept 2026 to Dec 2026',
     desc: 'Built an LLM agent that pins each Spark 4.1 regression to its exact commit by matching diffs to slowed operators. Replaced the team’s release-baseline checks with night-to-night Welch’s t-tests on 1,030 runs, now its primary tool. Shipped the agent 4 weeks early on Bedrock and ECS, cutting debugging time from 1-3 hours to 5 minutes. Verified 526,000+ extracted metrics per build against the team’s performance reports, with zero mismatches.',
   },
   {
@@ -64,9 +70,9 @@ const experiences = [
 
 const skillGroups: Record<string, string[]> = {
   'Languages': ['Python', 'Java', 'TypeScript', 'JavaScript', 'SQL', 'Scala', 'Bash', 'HTML/CSS'],
-  'Machine Learning': ['PyTorch', 'TensorFlow', 'Hugging Face', 'vLLM', 'Ollama', 'Stable-Baselines3', 'scikit-learn', 'OpenCV'],
+  'Machine Learning': ['PyTorch', 'TensorFlow', 'Hugging Face', 'vLLM', 'Ollama', 'Strands Agents', 'scikit-learn', 'OpenCV'],
   'Data': ['Apache Spark', 'PostgreSQL (pgvector)', 'MongoDB', 'SQLite', 'NumPy', 'Pandas', 'Matplotlib'],
-  'Cloud & DevOps': ['AWS (S3, Lambda, ECS, Bedrock)', 'Google Cloud', 'Docker', 'GitHub Actions', 'Linux', 'Git'],
+  'Cloud & DevOps': ['AWS (S3, Lambda, ECS, Bedrock, DynamoDB, CDK)', 'Google Cloud', 'Docker', 'GitHub Actions', 'Linux', 'Git'],
   'Web & Testing': ['FastAPI', 'SQLAlchemy', 'REST APIs', 'React', 'Next.js', 'Tailwind CSS', 'pytest'],
 }
 
@@ -130,7 +136,7 @@ export default function About() {
                 <h3 className="text-white font-semibold text-lg">UC Irvine</h3>
                 <p className="text-sm mb-4" style={{ color: '#d0d0d0' }}>B.S. Computer Science, Intelligent Systems</p>
                 <div className="pt-4" style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
-                  <p className="text-3xl font-semibold text-white">3.8</p>
+                  <p className="text-3xl font-semibold text-white">3.9</p>
                   <p className="text-xs font-mono mt-1" style={{ color: '#9a9a9a' }}>GPA · Expected June 2028</p>
                   <p className="text-xs font-mono mt-2" style={{ color: '#ffffff' }}>Dean's Honor List: Fall '25, Winter '26, Spring '26</p>
                 </div>
