@@ -71,7 +71,7 @@ const roles = [
 const sections = ['Hero', 'About', 'Projects', 'Contact']
 
 const stats = [
-  { val: 3.8, suffix: '', prefix: '', label: 'GPA' },
+  { val: 3.9, suffix: '', prefix: '', label: 'GPA' },
   { val: 70, suffix: '%', prefix: '', label: 'GSM8K after GRPO' },
   { val: 596, suffix: '', prefix: '', label: 'Chronicle boards' },
 ]
@@ -369,7 +369,7 @@ export default function Home() {
                       style={{ background: '#ffffff', borderRadius: '50%' }}
                       aria-hidden="true"
                     />
-                    Software Development Engineer Intern @ AWS · Sept 2026 to Present
+                    Incoming Software Engineer Intern @ Meta · Summer 2027
                   </span>
                 </motion.div>
 
@@ -499,9 +499,9 @@ export default function Home() {
                   </p>
                   <ul className="space-y-2">
                     {[
-                      'Software Development Engineer Intern at AWS, Sept 2026 to Present',
+                      'Incoming Software Engineer Intern at Meta, Summer 2027',
+                      'Software Development Engineer Intern at AWS, Sept 2026 to Dec 2026',
                       'Building Chronicle, a job search engine over nearly 600 company boards',
-                      'Open to Summer 2027 SWE and ML internships',
                     ].map((item) => (
                       <li key={item} className="flex items-start gap-2 text-sm" style={{ color: '#d0d0d0' }}>
                         <span style={{ color: '#ffffff', marginTop: 2 }}>›</span>
